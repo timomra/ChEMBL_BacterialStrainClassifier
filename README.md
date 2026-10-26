@@ -2,7 +2,7 @@
 
 **Motivation:**<br>
 A common issue when analysing antimicrobial activity data from ChEMBL is non-standardised strain names for entries in the database. 
-for example when analysing data for Klebsiella pneumoniae, the strain ATCC 700603 may appear as
+For example: when analysing data for Klebsiella pneumoniae, the strain ATCC 700603 may appear as
 - '700603'
 - 'ATCC 700603'
 - 'ATCC700603'
